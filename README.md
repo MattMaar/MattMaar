@@ -1,5 +1,6 @@
 ## Hi there 👋
 
+I am currently learning Git and Markdown skills, as well as the skillset of a Technical Writer.
 <!--
 **MattMaar/MattMaar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
